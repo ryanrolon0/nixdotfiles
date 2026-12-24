@@ -268,6 +268,8 @@ hl.bind(mainMod .. "+ESCAPE", hl.dsp.exec_cmd(ipc .. "panel-toggle control-cente
 hl.bind(mainMod .. "+comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
 hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold"))
 hl.bind("ALT + SHIFT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold reverse"))
+hl.bind(mainMod .. "+ ALT + L", hl.dsp.exec_cmd(ipc .. "session lock"))
+hl.bind(mainMod .. "+ SHIFT + Q", hl.dsp.exec_cmd(ipc .. "panel-toggle session"))
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
