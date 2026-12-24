@@ -7,9 +7,8 @@
       size = 11;
     };
 
-    extraConfig = builtins.readFile ./noctalia.conf;
-
     settings = {
+      include = "themes/noctalia.conf";
       confirm_os_window_close = 0;
     };
 

@@ -34,7 +34,6 @@
             useGlobalPkgs = true;
             useUserPackages = true;
             users.rryan = import ./home/home.nix;
-            backupFileExtension = "backup";
 
             extraSpecialArgs = { inherit inputs; };
           };
