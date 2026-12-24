@@ -6,6 +6,7 @@
     ./git.nix
     ./hyprland/hyprland.nix
     ./kitty.nix
+    ./niri/niri.nix
     ./noctalia.nix
     ./starship.nix
   ];
