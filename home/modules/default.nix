@@ -4,8 +4,7 @@
     ./bat.nix
     ./eza.nix
     ./git.nix
-    ./hyprland/hyprland.nix
-    ./kitty.nix
+    ./kitty/kitty.nix
     ./niri/niri.nix
     ./noctalia.nix
     ./starship.nix

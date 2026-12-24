@@ -15,11 +15,16 @@
     };
 
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
+
+    qylock.url = "github:Darkkal44/qylock";
   };
 
-  outputs = { self, nixpkgs, home-manager, ... }@inputs: {
+  outputs = { self, nixpkgs, home-manager, qylock, ... }@inputs: {
     nixosConfigurations.nix-pyre = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
+
+      specialArgs = { inherit qylock; };
+
       modules = [
         ./system/configuration.nix
 

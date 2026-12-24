@@ -6,5 +6,7 @@
     firefox
     kitty
     vim
+
+#    kdePackages.qt5compat
   ];
 }
