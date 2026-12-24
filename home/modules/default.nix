@@ -6,9 +6,9 @@
     ./git.nix
     ./gtk.nix
     ./kitty.nix
+    ./lazyvim.nix
     ./niri/niri.nix
     ./noctalia.nix
-    ./nvf.nix
     ./starship.nix
   ];
 }
