@@ -19,7 +19,7 @@
 
         templates = {
           enable_builtin_templates = true;
-          builtin_ids = [ "kitty" ];
+          builtin_ids = [ "kitty" "niri" ];
         };
       };
 

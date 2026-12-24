@@ -9,6 +9,8 @@
 
     settings = {
       include = "themes/noctalia.conf";
+      background_opacity = 0.9;
+      background_blur = 1;
       confirm_os_window_close = 0;
     };
 
