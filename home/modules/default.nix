@@ -8,6 +8,7 @@
     ./kitty.nix
     ./niri/niri.nix
     ./noctalia.nix
+    ./nvf.nix
     ./starship.nix
   ];
 }

@@ -16,6 +16,11 @@
 
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
 
+    nvf = {
+      url = "github:NotAShelf/nvf";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     qylock.url = "github:Darkkal44/qylock";
   };
 

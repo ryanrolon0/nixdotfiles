@@ -4,9 +4,12 @@
     fastfetch
 
     # Desktop stuffs
-    nautilus
+    luciole
     
     # Fonts
     nerd-fonts.jetbrains-mono
+
+    # Styles
+    bibata-cursors
   ];
 }
