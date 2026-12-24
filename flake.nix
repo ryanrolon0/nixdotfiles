@@ -14,12 +14,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    lazyvim.url = "github:pfassina/lazyvim-nix";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
-
     qylock.url = "github:Darkkal44/qylock";
   };
 
-  outputs = { self, nixpkgs, home-manager, qylock, ... }@inputs: {
+  outputs = { self, nixpkgs, home-manager, lazyvim, qylock, ... }@inputs: {
     nixosConfigurations.nix-pyre = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
 
@@ -35,7 +35,9 @@
             useUserPackages = true;
             users.rryan = import ./home/home.nix;
 
-            extraSpecialArgs = { inherit inputs; };
+            extraSpecialArgs = {
+              inherit inputs lazyvim;
+            };
           };
         }
       ];
