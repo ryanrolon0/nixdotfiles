@@ -3,6 +3,10 @@
     # CLI goodies
     fastfetch
 
+    # Compilers and interpreters
+    gcc
+    python3
+
     # Desktop stuffs
     luciole
     

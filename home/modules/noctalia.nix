@@ -22,7 +22,7 @@
           builtin_ids = [ "gtk3" "gtk4" "kitty" "luciole" "niri" ];
 
           enable_community_templates = true;
-          community_ids = [ "bat" "papirus-icons" ];
+          community_ids = [ "bat" "lazyvim" "papirus-icons" ];
         };
       };
 
