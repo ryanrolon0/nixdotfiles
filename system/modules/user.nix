@@ -1,8 +1,8 @@
-{
+{ pkgs, ... }:{
   users.users."rryan" = {
     isNormalUser = true;
     description = "Ryan Rolon";
     extraGroups = [ "networkmanager" "wheel" ];
-    # packages = with pkgs; [];
+    shell = pkgs.zsh;
   };
 }

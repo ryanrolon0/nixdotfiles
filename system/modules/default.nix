@@ -2,7 +2,6 @@
   imports = [
     ./bluetooth.nix
     ./bootloader.nix
-    ./env.nix
     ./networkmanager.nix
     ./niri.nix
     ./pipewire.nix
@@ -11,5 +10,6 @@
     ./timelocal.nix
     ./upower.nix
     ./user.nix
+    ./zsh.nix
   ];
 }
