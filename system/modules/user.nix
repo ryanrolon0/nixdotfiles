@@ -3,6 +3,5 @@
     isNormalUser = true;
     description = "Ryan Rolon";
     extraGroups = [ "networkmanager" "wheel" ];
-    shell = pkgs.zsh;
   };
 }

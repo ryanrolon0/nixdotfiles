@@ -10,6 +10,5 @@
     ./niri/niri.nix
     ./noctalia.nix
     ./starship.nix
-    ./zsh.nix
   ];
 }

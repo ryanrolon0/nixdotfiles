@@ -10,6 +10,5 @@
     ./timelocal.nix
     ./upower.nix
     ./user.nix
-    ./zsh.nix
   ];
 }
