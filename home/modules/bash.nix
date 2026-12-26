@@ -1,6 +1,11 @@
 {
   programs.bash = {
     enable = true;
+    enableCompletion = true;
+
+    initExtra = ''
+      pfetch
+    '';
     
     shellAliases = {
       autoremove = "sudo nix-collect-garbage -d";

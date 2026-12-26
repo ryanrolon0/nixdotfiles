@@ -11,9 +11,13 @@
 
       bar = {
         default = {
-          start = [ "wallpaper" "clipboard" "notifications" "workspaces" "media" ];
+          background_opacity = 0.75;
+          capsule = true;
+          margin_ends = 0;
+
+          start = [ "workspaces" "wallpaper" "clipboard" "notifications" "active_window" ];
           center = [ "clock" ];
-          end = [ "tray" "network" "bluetooth" "brightness" "volume" "battery" ];
+          end = [ "media" "tray" "network" "bluetooth" "brightness" "volume" "battery" "session" ];
         };
 
         order = [ "default" ];
@@ -21,11 +25,15 @@
 
       battery.warning_threshold = 20;
 
+      desktop_widgets.enabled = false;
+
       location.auto_locate = true;
 
       shell = {
-        time_format = "{:%I:%M%p}";
         date_format = "%A, %x";
+        time_format = "{:%I:%M%p}";
+
+        panel.transparency_mode = "soft";
       };
 
       theme = {

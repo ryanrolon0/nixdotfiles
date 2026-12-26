@@ -2,6 +2,7 @@
   home.packages = with pkgs; [
     # CLI goodies
     fastfetch
+    pfetch-rs
 
     # Compilers and interpreters
     gcc
