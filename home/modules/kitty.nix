@@ -15,6 +15,6 @@
       cursor_trail = 1;
     };
 
-    shellIntegration.enableBashIntegration = true;
+    shellIntegration.enableFishIntegration = true;
   };
 }

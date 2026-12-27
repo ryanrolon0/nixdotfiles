@@ -2,6 +2,7 @@
   imports = [
     ./bluetooth.nix
     ./bootloader.nix
+    ./fish.nix
     ./networkmanager.nix
     ./niri.nix
     ./pipewire.nix
