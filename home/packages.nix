@@ -1,6 +1,7 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     # CLI goodies
+    bat
     fastfetch
     pfetch-rs
 

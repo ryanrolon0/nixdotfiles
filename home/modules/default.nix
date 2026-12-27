@@ -1,8 +1,8 @@
 {
   imports = [
-    ./bash.nix
-    ./bat.nix
+    ./btop.nix
     ./eza.nix
+    ./fish.nix
     ./git.nix
     ./gtk.nix
     ./kitty.nix

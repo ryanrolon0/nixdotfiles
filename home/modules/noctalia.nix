@@ -43,7 +43,7 @@
 
         templates = {
           enable_builtin_templates = true;
-          builtin_ids = [ "gtk3" "gtk4" "kitty" "luciole" "niri" ];
+          builtin_ids = [ "btop" "gtk3" "gtk4" "kitty" "luciole" "niri" ];
 
           enable_community_templates = true;
           community_ids = [ "bat" "lazyvim" "papirus-icons" "pywalfox" ];

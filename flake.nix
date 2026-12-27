@@ -33,6 +33,7 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
+            backupFileExtension = "backup";
             users.rryan = import ./home/home.nix;
 
             extraSpecialArgs = {
