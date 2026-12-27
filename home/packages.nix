@@ -14,6 +14,7 @@
     
     # Fonts
     nerd-fonts.jetbrains-mono
+    ubuntu-sans
 
     # Styles
     bibata-cursors

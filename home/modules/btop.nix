@@ -1,3 +1,10 @@
 {
-  programs.btop.enable = true;
+  programs.btop = {
+    enable = true;
+
+    settings = {
+      color_theme = "noctalia";
+      theme_background = false;
+    };
+  };
 }
