@@ -3,5 +3,7 @@
     enable = true;
     enableFishIntegration = true;
     enableTransience = true;
+
+    presets = [ "pure-preset" ];
   };
 }

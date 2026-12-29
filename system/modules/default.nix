@@ -3,11 +3,11 @@
     ./bluetooth.nix
     ./bootloader.nix
     ./fish.nix
-    ./networkmanager.nix
+    ./networking.nix
     ./niri.nix
-    ./pipewire.nix
     ./powerprofile.nix
     ./sddm.nix
+    ./sound.nix
     ./timelocal.nix
     ./upower.nix
     ./user.nix
